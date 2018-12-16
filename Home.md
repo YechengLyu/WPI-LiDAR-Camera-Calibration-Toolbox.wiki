@@ -28,5 +28,7 @@ An available examples: x>0; x<2; y>z; z./x>1.6/8; r<9.
 1. Before the toolbox starts estimation, it asks you to select if you want to calibrate pinhole camera model and fisheye camera model. You can select either of them or both and type the lower boundaries and upper boundaries. 
 1. The toolbox then executes the genetic algorithm and estimate the parameters of the extrinsic and intrinsic matrix. The result will be saved in a .mat file and a txt file. You can check param_pinhole.mat and calib_LiDAR_to_cam_pinhole.txt for pinhole model estimation, and param_fisheye.mat and calib_LiDAR_to_cam_fisheye.txt for fisheye model estimation.
 
-#### Bugs & Feature Requests
+# Example
+
+# Bugs & Feature Requests
 Please report bugs and request features using the [Issue Tracker](https://github.com/YechengLyu/WPI-LiDAR-Camera-Calibration-Toolbox/issues).
