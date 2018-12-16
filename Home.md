@@ -11,7 +11,7 @@ This toolbox is developed by Yecheng Lyu who is at WPI [Embedded Computing Lab](
 The source code is released under an [MIT license](https://github.com/YechengLyu/WPI-LiDAR-Camera-Calibration-Toolbox/blob/master/LICENSE).
 
 <a href="http://computing.wpi.edu/index.html"><img src="http://computing.wpi.edu/public/images/chip.jpg" height="200" title="WPI Embedded Computing Lab"></a>
-<a href="www.linkedin.com/in/yecheng-lyu"><img src="http://computing.wpi.edu/public/images/yecheng.jpg" height="200" title="Yecheng Lyu"></a>
+<a href="http://www.linkedin.com/in/yecheng-lyu/"><img src="http://computing.wpi.edu/public/images/yecheng.jpg" height="200" title="Yecheng Lyu"></a>
 # How to use
 #### Before using the toolbox
 Before applying the toolbox you need to record a rosbag containing the LiDAR and camera frames. Though a professional checkerboard is not in need, you still need a piece of cardboard with a distinguishable upper corner. In our test, we rotated the checkerboard by 45&deg; so that one of the corners is up to the sky.
