@@ -14,4 +14,8 @@ The source code is released under an [MIT license](https://github.com/YechengLyu
 
 # How to use
 #### Before using the toolbox
-Before applying the toolbox you need to record a rosbag containing the LiDAR and camera frames. Though a professional checkerboard is not in need, you still need a piece of cardboard with a distinguishable upper corner. In our test we rotated the checkerboard by 45&deg so that one of the corner is up to the sky.
+Before applying the toolbox you need to record a rosbag containing the LiDAR and camera frames. Though a professional checkerboard is not in need, you still need a piece of cardboard with a distinguishable upper corner. In our test, we rotated the checkerboard by 45&deg; so that one of the corners is up to the sky.
+
+Then you can record the rosbag. It is recommended to set camera frame rate 1.5x faster than LiDAR frame rate to eliminate the time offset between the selected LiDAR frame and the corresponding camera frame. It is also recommended to record the rosbag in an open space so that the field of view (FOV) in the toolbox can be set easily.
+
+#### Using the toolbox for calibration
