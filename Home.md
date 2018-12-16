@@ -10,7 +10,7 @@ This toolbox is developed by Yecheng Lyu who is at WPI [Embedded Computing Lab](
 
 The source code is released under an [MIT license](https://github.com/YechengLyu/WPI-LiDAR-Camera-Calibration-Toolbox/blob/master/LICENSE).
 
-![WPI Embedded Computing Lab](http://computing.wpi.edu/public/images/chip.jpg)
+![WPI Embedded Computing Lab](http://computing.wpi.edu/public/images/chip.jpg "WPI Embedded Computing Lab") ![Yecheng Lyu](http://computing.wpi.edu/public/images/yecheng.jpg "Yecheng Lyu")
 
 # How to use
 #### Before using the toolbox
