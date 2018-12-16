@@ -14,3 +14,4 @@ The source code is released under an [MIT license](https://github.com/YechengLyu
 
 # How to use
 #### Before using the toolbox
+Before applying the toolbox you need to record a rosbag containing the LiDAR and camera frames. Though a professional checkerboard is not in need, you still need a piece of cardboard with a distinguishable upper corner. In our test we rotated the checkerboard by 45&deg so that one of the corner is up to the sky.
